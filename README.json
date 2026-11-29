@@ -55,7 +55,7 @@
                 "open_issues": 17,
                 "owner": "google",
                 "repo": "myanmar-tools",
-                "stars": 269,
+                "stars": 270,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:42:50.857Z"
@@ -1203,7 +1203,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:14:33.597Z",
+    "last_updated": "2026-11-29T13:32:25.645Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Myanmar Projects and Resources",
